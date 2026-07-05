@@ -1,0 +1,20 @@
+{
+  "name": "Controlo de Gastos",
+  "short_name": "Gastos",
+  "start_url": "./controlo-de-gastos.html",
+  "display": "standalone",
+  "background_color": "#1c1b19",
+  "theme_color": "#1c1b19",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192x192/0b6b72/ffffff?text=G",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://via.placeholder.com/512x512/0b6b72/ffffff?text=G",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
